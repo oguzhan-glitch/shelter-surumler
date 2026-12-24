@@ -1,0 +1,28 @@
+{
+ "fmt": 1,
+ "app": "OtomatikIndirici",
+ "surum": "4.24.23",
+ "tarih": "2026-12-24",
+ "notlar": "Canlı kayıt, X yer işaretleri ve Stripchat düzeltmeleri. Ayrıntısı: Ayarlar › Yenilikler.",
+ "electron": "45.8.2",
+ "taban": "https://github.com/oguzhan-glitch/shelter-surumler/releases/download/v4.24.23/",
+ "tam": {
+  "ad": "Shelter-4.24.23-windows-x64.zip",
+  "boyut": 328678341,
+  "sha256": "9627dcb9ffcbd9a8d4b80f0575152f13a58444c6ea1fa43b7ad83e3889b7ab8b"
+ },
+ "yamalar": [
+  {
+   "from": "4.24.19",
+   "ad": "OtomatikIndirici-4.24.23-yama-4.24.19.zip",
+   "boyut": 18527918,
+   "sha256": "63c651c70f22cc188c2b4da917c3e73471a7ee29fed1bad2777f13b471a00a5c"
+  },
+  {
+   "from": "4.24.21",
+   "ad": "OtomatikIndirici-4.24.23-yama-4.24.21.zip",
+   "boyut": 13390421,
+   "sha256": "7a63ac06bb0cef9937c6806d3cb3fb1a19dc052ab9182d7cce72d5557ebc97f4"
+  }
+ ]
+}

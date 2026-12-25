@@ -1,0 +1,21 @@
+# "Run workflow" düğmesine basılınca surum.txt'te yazan sürümü yayımlar. Kendiliğinden hiç çalışmaz.
+name: Yayınla
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: yayinla
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          git init -q depo && cd depo
+          git remote add origin "https://github.com/$GH_REPO.git"
+          git fetch -q --depth 1 origin main && git checkout -q FETCH_HEAD
+      - run: node depo/araclar/yayinla.js depo

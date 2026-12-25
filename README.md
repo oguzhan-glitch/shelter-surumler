@@ -115,7 +115,8 @@ Yeni sürümler kendiliğinden gelir: Shelter açıkken yeni sürümü indirir, 
 
 ### Gizlilik ve güvenlik
 
-- Hesap istemez, kullanım verisi göndermez. Çökme kayıtları bilgisayarında kalır.
+- Hesap istemez, kullanım verisi göndermez. İndirme listen, kasan, ayarların ve çökme kayıtları bilgisayarında kalır.
+- Yeni sürüm ve yardımcı program denetimi GitHub'a bağlanır. GitHub, her site gibi, bağlanan bilgisayarın IP adresini görür.
 - Güncelleme paketleri imzalıdır, imzası tutmayan paket kurulmaz.
 - İstersen güvenli DNS (DoH) kullanır.
 
@@ -124,6 +125,7 @@ Yeni sürümler kendiliğinden gelir: Shelter açıkken yeni sürümü indirir, 
 - Yalnız indirme hakkın olan içeriği indir.
 - DRM korumalı içerik indirilmez; robot denetimi, yaş onayı ve aktarım kotası aşılmaz.
 - Bazı özellikler (altyazı üretme, fotoğraf büyütme gibi) ilk kullanımda ek indirme ister. Fotoğraf büyütme için Vulkan destekli ekran kartı gerekir.
+- Bazı virüs programları DPI aşımının kullandığı GoodbyeDPI dosyasını riskli sayıp silebilir. Öteki özellikler bundan etkilenmez.
 - Shelter, burada adı geçen site ve programlarla bağlantılı değildir.
 
 ## Kaldırma

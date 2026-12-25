@@ -1,0 +1,28 @@
+{
+ "fmt": 1,
+ "app": "OtomatikIndirici",
+ "surum": "4.24.26",
+ "tarih": "2026-12-25",
+ "notlar": "Sağlam dosyaya bozuk denmesi, FTP ilerlemesi, altyazı zamanı ve yapıştırılan bağlantılar düzeldi. Ayrıntısı: Ayarlar › Yenilikler.",
+ "electron": "45.8.2",
+ "taban": "https://github.com/oguzhan-glitch/shelter-surumler/releases/download/v4.24.26/",
+ "tam": {
+  "ad": "Shelter-4.24.26-windows-x64.zip",
+  "boyut": 328698172,
+  "sha256": "ec0a863284001d157612c7b0314e3567cc2a7cf3319111009241580c6fad2cf9"
+ },
+ "yamalar": [
+  {
+   "from": "4.24.19",
+   "ad": "OtomatikIndirici-4.24.26-yama-4.24.19.zip",
+   "boyut": 19514880,
+   "sha256": "6eb8bafd95fc54cf073afebe6c30d3d633f62c7cc1b13048248c23fd4b41acfe"
+  },
+  {
+   "from": "4.24.25",
+   "ad": "OtomatikIndirici-4.24.26-yama-4.24.25.zip",
+   "boyut": 11988584,
+   "sha256": "fba4aef5e18086cb6a1cd1ec5dbcc3da621d051cdbde1f4fd0167101ea729800"
+  }
+ ]
+}

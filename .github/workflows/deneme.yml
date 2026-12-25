@@ -1,0 +1,13 @@
+# Yayın düğmesinin ön denemesi: makine açılıyor mu (hiçbir şey yayınlamaz)
+name: deneme
+on:
+  push:
+    branches: [deneme]
+permissions:
+  contents: read
+jobs:
+  deneme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: node --version && gh --version | head -1 && df -h / | tail -1

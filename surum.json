@@ -1,0 +1,15 @@
+{
+ "fmt": 1,
+ "app": "OtomatikIndirici",
+ "surum": "4.24.28",
+ "tarih": "2026-12-25",
+ "notlar": "Otomatik güncelleme açıldı: bundan sonra yeni sürümleri Shelter kendisi indirip kurar. Süren indirme ve kayıtların bitmesini bekler, ayarların ve Kasa korunur.",
+ "electron": "45.8.2",
+ "taban": "https://github.com/oguzhan-glitch/shelter-surumler/releases/download/v4.24.28/",
+ "tam": {
+  "ad": "Shelter-windows-x64.zip",
+  "boyut": 328721317,
+  "sha256": "eabbe54412389e01304493d519b0b6f02a9ac05883d9c5d15c3261da9edede20"
+ },
+ "yamalar": []
+}

@@ -1,4 +1,4 @@
-# Yayın düğmesinin ön denemesi: makine açılıyor mu (hiçbir şey yayınlamaz)
+# Yayın düğmesinin provası: aynı adımlar, ama hiçbir şey yayınlamaz
 name: deneme
 on:
   push:
@@ -8,6 +8,13 @@ permissions:
 jobs:
   deneme:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
     steps:
-      - run: node --version && gh --version | head -1 && df -h / | tail -1
+      - run: |
+          git init -q depo && cd depo
+          git remote add origin "https://github.com/$GH_REPO.git"
+          git fetch -q --depth 1 origin main && git checkout -q FETCH_HEAD
+      - run: node depo/araclar/yayinla.js depo --prova
